@@ -1,0 +1,9 @@
+{
+  "name": { "message": "Natural Volume for YouTube" },
+  "description": { "message": "Makes YouTube volume change evenly to the ear, arrow keys included." },
+  "enabled": { "message": "Natural volume" },
+  "exponent": { "message": "Curve exponent" },
+  "linear": { "message": "1 = original" },
+  "steep": { "message": "4 = steepest" },
+  "hint": { "message": "The slider at 50% lowers the sound by $DB$ dB.", "placeholders": { "db": { "content": "$1", "example": "18" } } }
+}

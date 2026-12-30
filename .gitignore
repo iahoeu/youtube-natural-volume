@@ -1,0 +1,8 @@
+# Secrets and local config
+.env
+*.key
+*.pem
+
+# Build output and caches (extend per stack)
+/dist/
+__pycache__/

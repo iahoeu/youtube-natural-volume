@@ -1,0 +1,9 @@
+{
+  "name": { "message": "Přirozená hlasitost pro YouTube" },
+  "description": { "message": "Hlasitost na YouTube se mění rovnoměrně podle sluchu, i při ovládání šipkami." },
+  "enabled": { "message": "Přirozená hlasitost" },
+  "exponent": { "message": "Exponent křivky" },
+  "linear": { "message": "1 = původní" },
+  "steep": { "message": "4 = nejstrmější" },
+  "hint": { "message": "Posuvník na 50 % ztiší zvuk o $DB$ dB.", "placeholders": { "db": { "content": "$1", "example": "18" } } }
+}
