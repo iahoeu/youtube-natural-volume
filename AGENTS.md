@@ -43,4 +43,4 @@ SHOTS=/tmp/shots npm test   # navíc uloží snímky popupu
 - **Commity:** jen vyjmenované soubory (nikdy `git add -A`, `git add .`, `git commit -a`), před commitem zkontroluj `git diff --cached --stat`.
 - **Texty:** každý nový text přidej do obou jazyků, změnu v `README.md` promítni i do `README.en.md`.
 - **Verze:** jen v `extension/manifest.json`. Při vydání zvyš poslední číslo, commitni a označ anotovaným tagem `vX.Y.Z`. Prostřední a první číslo mění jen uživatel.
-- **Remoty:** `origin` je Gitea (`iaho/youtube-natural-volume`), `github` je `iahoeu/youtube-natural-volume`. Pushuj na oba.
+- **Remoty:** `origin` je Gitea (`iaho/youtube-natural-volume`, privátní), `github` je `iahoeu/youtube-natural-volume` (veřejné, licence MIT). Pushuj na oba.

@@ -32,3 +32,7 @@ Check your sound card's effects. On Linux, the Sound Blaster Z has a Smart Volum
 amixer -c Creative sset 'FX: Smart Volume' off
 sudo alsactl store
 ```
+
+## License
+
+[MIT](LICENSE). You are free to use, modify and share this extension as long as you keep the copyright notice and the license text.

@@ -32,3 +32,7 @@ Zkontroluj efekty zvukovky. Sound Blaster Z má v Linuxu funkci Smart Volume, kt
 amixer -c Creative sset 'FX: Smart Volume' off
 sudo alsactl store
 ```
+
+## Licence
+
+[MIT](LICENSE). Rozšíření můžeš volně používat, upravovat i šířit, když zachováš uvedení autora a text licence.

@@ -1,6 +1,7 @@
 {
   "name": "youtube-natural-volume",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": { "test": "node tests/e2e.mjs" }
 }
