@@ -4,7 +4,7 @@ Drží jen to, co platí teď. Otevřené úkoly jsou v [TODO.md](../TODO.md), p
 
 ## Kde projekt je (30. 12. 2026)
 
-- **Verze:** 1.0.0, instaluje se jako rozbalené rozšíření.
+- **Verze:** 1.0.1 (licence MIT), instaluje se jako rozbalené rozšíření.
 - **Křivka, šipky, vypínač, exponent, cs a en:** ověřené automatickým testem v Brave na skutečném YouTube.
 
 ## Známá omezení
